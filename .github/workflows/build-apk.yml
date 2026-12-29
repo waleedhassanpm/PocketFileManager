@@ -17,8 +17,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q PocketFileManager-Android-Project.zip -d project
-          ls -la project
+          unzip -q PocketFileManager-Android-Project-Fixed.zip -d project
 
       - name: Set up Java
         uses: actions/setup-java@v4
